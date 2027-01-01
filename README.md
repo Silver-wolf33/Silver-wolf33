@@ -3,7 +3,7 @@
   Visual direction: Code 'n Coffee — graphite, subtle violet, electric blue.
   Replace any link or detail if your public profile changes.
 
-<div align="center">
+<div align="center"> 
 
 <img src="https://capsule-render.vercel.app/api?type=rect\&color=0:101116,50:171923,100:25213A\&height=190\&section=header\&text=SARWAR%20HOSSEN\&fontSize=42\&fontColor=F4F4F5\&fontAlignY=42\&desc=SOFTWARE%20DEVELOPER%20%7C%20RESEARCHER%20%7C%20AI%2FML%20ENTHUSIAST\&descSize=12\&descAlignY=66\&descColor=A5B4FC" alt="Sarwar Hossen — Software Developer, Researcher, AI/ML Enthusiast" />
 
