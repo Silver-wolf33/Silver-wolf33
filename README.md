@@ -1,4 +1,4 @@
-<div align="center"><img src="./assets/cover.png" alt="Sarwar Hossen — Software Developer, AI/ML Enthusiast"width="100%" /><p>
+<div align="center"><img src="./assets/cover.jpg" alt="Sarwar Hossen — Software Developer, AI/ML Enthusiast"width="100%" /><p>
   <a href="https://code-n-coffee.onrender.com/"><strong>Explore My Portfolio ↗</strong></a>
   &nbsp; · &nbsp;
   <a href="mailto:hossensarwar7@gmail.com">Get in Touch</a>
